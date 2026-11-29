@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Sunil 👋
 
-<!--
-**iamsunil-singh/iamsunil-singh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at **Infosys** (Hyderabad, India), working on **Wingspan** — a multi-tenant enterprise learning platform serving 35+ enterprise tenants. Frontend specialist in **Angular**, now building backend depth with **Java and Spring Boot**.
 
-Here are some ideas to get you started:
+**What I've worked on**
+- Multi-tenant login flow with route guards, role-based UI and HTTP interceptors
+- Portal Management module — tenants customise login, home, header and footer pages at runtime through JSON-driven UI configuration
+- RRule-based recurrence scheduling UI, gamification badges, i18n and dynamic theming
+- Performance work: request deduplication, response caching, lazy-loaded feature modules
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently**
+- 🌱 Learning Spring Boot, JPA/Hibernate, MySQL, Redis, Spring Security, Kafka and Docker
+- 🔨 Up next: a Splitwise-style expense-sharing backend (Spring Boot + MySQL)
+- 🧠 Practising Data Structures & Algorithms in Java
+
+**Tech stack**
+
+`Angular` `TypeScript` `JavaScript` `RxJS` `Angular Material` `HTML5` `SCSS` `Tailwind CSS` `Java` `Spring Boot` `REST APIs` `MySQL` `Git`
+
+**Reach me**
+
+[LinkedIn](https://www.linkedin.com/in/iamsunil-singh) · dev.iamsunil@outlook.com
